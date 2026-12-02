@@ -30,7 +30,7 @@
 | 原始目录 | `Java/26AndroidCalculator` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaAndroidCalculator`](https://github.com/YuZhangWang/JavaAndroidCalculator) |
-| 配套博客 | [Android Calculator](https://yuzhang.wang/project-java-android-calculator/) |
+| 配套博客 | [Android Calculator](https://yuzhang.wang/257-java-android-calculator/) |
 
 ## 目录结构
 
@@ -145,7 +145,7 @@ import static org.junit.Assert.*;
 
 ## 相关文章
 
-- 博客文章：[Android Calculator](https://yuzhang.wang/project-java-android-calculator/)
+- 博客文章：[Android Calculator](https://yuzhang.wang/257-java-android-calculator/)
 - GitHub 仓库：[JavaAndroidCalculator](https://github.com/YuZhangWang/JavaAndroidCalculator)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
